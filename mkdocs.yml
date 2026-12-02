@@ -33,6 +33,7 @@ nav:
   - Downloads: downloads.md
 
 extra:
+  homepage: https://dcc.ariviti.org/tabs/
   cdn_url: "https://cdn.ariviti.com/tabs"
   generator: false
 
