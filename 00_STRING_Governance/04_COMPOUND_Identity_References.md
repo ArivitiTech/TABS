@@ -5,19 +5,19 @@
 
 ## What This File Is
 
-Compounds are complete, sendable artifacts — built from Molecules (code/template files), which are built from Atoms, Particles, and Strings. Each entry below defines a deliverable and points to its specification.
+Compounds are complete, sendable files built from Molecules (code/template files), which use Atoms, Particles, and Strings. Each entry below defines a deliverable and its specification.
 
 ## Deliverable Reference
 
-| Compound                              | Notes                                                                                             |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| **This Annexure (`.pptx`)**           | Use as a visual precedent for future `.pptx` deliverables.                                        |
-| **Email Signature**                   | See the specification below; refer to the Molecules manifest and IT/Workspace policy for implementation. |
-| **Case Study (`.docx` / web)**        | See the structure below; use a `.dotx` master or locked web template.                             |
-| **One-Pager (`.docx` / `.pdf`)**      | See the full structure below.                                                                    |
-| **Slide Deck (`.pptx`)**              | See the minimum structure below; use a dedicated `.potx` master.                                  |
-| **LinkedIn Post**                     | Text-only; governed by the template below and the Never List (Strings doc).                       |
-| **About / Leadership Page (`.html`)** | See the template below.                                                                           |
+| Compound                              | Notes                                                                                 |
+| ------------------------------------- | ------------------------------------------------------------------------------------- |
+| **This Annexure (`.pptx`)**           | Use as the visual model for future `.pptx` deliverables.                              |
+| **Email Signature**                   | See the specification below. For setup, see the Molecules manifest and IT/Workspace policy. |
+| **Case Study (`.docx` / web)**        | See the structure below. Use a `.dotx` master or locked web template.                 |
+| **One-Pager (`.docx` / `.pdf`)**      | See the full structure below.                                                         |
+| **Slide Deck (`.pptx`)**              | See the minimum structure below. Use a dedicated `.potx` master.                      |
+| **LinkedIn Post**                     | Text-only. Follows the template below and the Never List (Strings doc).               |
+| **About / Leadership Page (`.html`)** | See the template below.                                                               |
 
 ---
 
@@ -25,7 +25,7 @@ Compounds are complete, sendable artifacts — built from Molecules (code/templa
 
 ### Principle
 
-An email signature is seen more often than almost any other brand asset — and is the easiest one to let drift, because everyone edits their own. **Lock the template, not the person's willingness to comply.**
+Signatures are among the most-seen brand assets and drift easily because everyone edits their own. **Lock the template.**
 
 ### Standard Template
 
@@ -39,12 +39,12 @@ An email signature is seen more often than almost any other brand asset — and 
 Intelligence Amplified.
 ```
 
-**Typography:** Plus Jakarta Sans only (Space Grotesk and Chillax don't render reliably across email clients).
-**Colors:** Name in Soft Black `#2E2E2E`. Role and links in Royal Indigo `#3B3EA9`. No Orange in signatures — small orange text fails contrast (Particles → Accessibility) and email clients often can't render it consistently anyway.
-**No italics** — consistent with the system-wide rule in Particles → Typography.
+**Typography:** Plus Jakarta Sans only. Space Grotesk and Chillax do not render reliably in email clients.
+**Colors:** Name in Soft Black `#2E2E2E`. Role and links in Royal Indigo `#3B3EA9`. No Orange in signatures: small orange text fails contrast (Particles → Accessibility) and renders inconsistently.
+**No italics.** This follows the system-wide rule in Particles → Typography.
 
 ### HTML Reference Block
-*Reference only — production version should be MJML, see Molecules manifest*
+*Reference only. The production version should be MJML; see Molecules manifest.*
 
 ```html
 <table style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; color: #2E2E2E;">
@@ -68,23 +68,23 @@ Intelligence Amplified.
 
 ### Do / Don't
 
-| Do                                                                                                                                  | Don't                                                                                                                                                       |
-| ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Use the symbol icon only (32px), never the full lockup — full lockup at signature scale falls below the 24px minimum size and blurs | Embed the full-color primary lockup as a large banner image                                                                                                 |
-| Use web-safe fallback fonts (`Arial, sans-serif`) since Plus Jakarta Sans isn't guaranteed to render in Outlook                     | Rely on custom fonts rendering correctly across all mail clients                                                                                            |
-| Keep it to 4 lines maximum                                                                                                          | Add quotes, social icons, calendar-booking banners, or promotional graphics — every addition is a new maintenance liability and a new place to go off-brand |
-| Update centrally and redistribute (via IT/Google Workspace signature policy if available)                                           | Let each employee hand-edit their own signature file                                                                                                        |
+| Do                                                                                                                    | Don't                                                                                                        |
+| --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Use the symbol icon only (32px), never the full lockup. At signature scale the lockup falls below the 24px minimum and blurs | Embed the full-color primary lockup as a large banner image                                                  |
+| Use web-safe fallback fonts (`Arial, sans-serif`). Plus Jakarta Sans may not render in Outlook                        | Rely on custom fonts rendering correctly in all mail clients                                                 |
+| Keep it to 4 lines maximum                                                                                            | Add quotes, social icons, calendar-booking banners, or promotional graphics. Each one adds upkeep and off-brand risk |
+| Update centrally and redistribute (via IT/Google Workspace signature policy if available)                             | Let each employee hand-edit their own signature file                                                         |
 
-**Why no campaign banners:** signatures are infrastructure, not marketing real estate. Every "temporary" campaign banner outlives the campaign by months and becomes a compliance debt. If a campaign needs promotion, it goes in the newsletter or LinkedIn — never the signature.
+**No campaign banners.** Signatures are infrastructure, not marketing space. "Temporary" banners outlast campaigns by months and become compliance debt. Promote campaigns in the newsletter or on LinkedIn.
 
-**Governance:** one person owns the signature template (Decision Rights Table, Strings doc). Updates ship as a single distributed file or workspace policy push — never as a "please update your signature" email that half the team ignores.
+**Governance:** one person owns the signature template (Decision Rights Table, Strings doc). Ship updates as a single distributed file or workspace policy push, not as an email asking people to update.
 
 ---
 
 ## The GEO-Ready Content Block
-*The universal content pattern underneath every compound below — closes a real gap*
+*The base content pattern for every compound below*
 
-LLM/AI-search citation now behaves like a second SEO channel, and it rewards exactly the structure the Voice system already requires (Strings doc): named claims, sourced evidence, specific outcomes.
+LLM/AI search citation works like a second SEO channel. It rewards what the Voice system requires (Strings doc): named claims, sourced evidence, specific outcomes.
 
 ```
 ## [Specific, quotable claim as a heading]
@@ -96,14 +96,14 @@ LLM/AI-search citation now behaves like a second SEO channel, and it rewards exa
 **Attribution:** [Named person or team, role]
 ```
 
-**Do:** structure every Insights/blog piece, every case study section, and every FAQ answer this way — a direct-answer sentence followed by sourced specifics.
-**Don't:** bury the answer inside a narrative paragraph. LLM crawlers (and skimming humans) reward the answer appearing in the first sentence, not the third paragraph.
+**Do:** structure every Insights/blog piece, case study section, and FAQ answer this way: a direct-answer sentence, then sourced specifics.
+**Don't:** hide the answer in a narrative paragraph. LLM crawlers and skimming readers both favor the answer in the first sentence.
 
 <!-- PRIVATE:START reason="present-tense claim about current site state" -->
-**Why this matters right now:** an empty Insights section produces near-zero citation surface — there's simply nothing structured for an LLM to find and quote. Every piece published from this template directly builds that surface.
+**Why this matters now:** an empty Insights section gives LLMs almost nothing structured to find and quote. Each piece published from this template adds to that surface.
 <!-- PRIVATE:END -->
 <!-- PUBLIC:START -->
-**Why this matters:** an empty content section produces near-zero citation surface, full stop — there's nothing structured for an LLM to find and quote. Every piece published from this template builds that surface instead.
+**Why this matters:** an empty content section gives LLMs almost nothing structured to find and quote. Each piece published from this template adds to that surface.
 <!-- PUBLIC:END -->
 
 ---
@@ -119,8 +119,8 @@ LLM/AI-search citation now behaves like a second SEO channel, and it rewards exa
 6. CTA — single next step, Orange button
 ```
 
-**Do:** publish even short case studies (400–600 words) regularly over long ones rarely — cadence beats length for both brand-health metrics and GEO citability.
-**Don't:** let a case study go out without a named proof point and a validated metric — an unsourced case study is a Never List violation, not a style choice.
+**Do:** publish short case studies (400–600 words) often rather than long ones rarely. Cadence matters more than length for brand-health metrics and GEO citation.
+**Don't:** publish a case study without a named proof point and a validated metric. An unsourced case study breaks the Never List.
 
 ---
 
@@ -133,7 +133,7 @@ Body: 3 proof blocks max, laid out horizontally
 Footer: "Intelligence Amplified." + contact
 ```
 
-**Rule:** a one-pager that needs a second page has failed the "Clarity" pillar (Strings doc). Cut, don't extend.
+**Rule:** a one-pager that needs a second page fails the "Clarity" pillar (Strings doc). Cut content; do not add a page.
 
 ---
 
@@ -147,8 +147,8 @@ Footer: "Intelligence Amplified." + contact
 | Proof    | 1 proof block per slide, never more        | Bold metric, sourced                           |
 | Close    | Single CTA, contact                        | Orange CTA button                              |
 
-**Do:** one idea per slide, always — this is the Design Philosophy "Clarity" law applied directly.
-**Don't:** build a slide with a bullet list longer than 4 items — split it into two slides.
+**Do:** one idea per slide. This applies the Design Philosophy "Clarity" law.
+**Don't:** use a bullet list longer than 4 items. Split it into two slides.
 
 ---
 
@@ -164,8 +164,8 @@ Footer: "Intelligence Amplified." + contact
 [Soft CTA — question or invitation, not "learn more"]
 ```
 
-**Do:** lead with the number or outcome, never with "We're excited to announce."
-**Don't:** use more than one emoji, ever, and only at the very end if used at all — per the Never List (Strings doc).
+**Do:** lead with the number or outcome, never "We're excited to announce."
+**Don't:** use more than one emoji, and only at the end if at all (Never List, Strings doc).
 
 ---
 
@@ -177,10 +177,10 @@ For each leader:
 [2–3 sentence bio — one specific credential or proof point, not a title list]
 ```
 
-**Content guidance:** name leaders and include relevant credentials to support the "Human-led" trait and provide a citable structure for "who runs Ariviti" queries.
+**Content guidance:** name leaders and list relevant credentials. This supports "Human-led" and answers "who runs Ariviti" queries.
 
 ---
 
 ## Template Governance
 
-Every compound above lives as a locked file once built (Figma, Google Slides master, Notion database, `.potx`/`.dotx`) — never a "here's an example from last time" copy-paste chain. New team members and external agencies start from the locked file, always. Until a compound's locked file exists, the specification in this document **is** the standard — treat the prose above as binding, not aspirational.
+Each compound above becomes a locked file once built (Figma, Google Slides master, Notion database, `.potx`/`.dotx`). Do not copy from past examples. Team members and agencies start from the locked file. Until it exists, this document **is** the binding standard.

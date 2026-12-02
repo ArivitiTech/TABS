@@ -1,7 +1,7 @@
 # 00 · Strings
 *Contains: Design Philosophy · Atomic Design Methodology · Voice, Tone & Vocabulary · Implementation & Governance*
 
-Strings are the governing laws — the rules that don't have a hex code or a font size, but that every particle, atom, molecule, and compound in this system must trace back to. If a component, a sentence, or a decision can't be justified against something in this file, it isn't on-system.
+Strings are the system's rules. Every particle, atom, molecule, and compound must trace back to them. Anything that cannot be justified against this file is off-system.
 
 - [Download Brand Guidelines](/00_STRING_Governance)
 
@@ -12,23 +12,23 @@ Strings are the governing laws — the rules that don't have a hex code or a fon
 
 ### The Governing Idea
 
-Core BG states it plainly: *"Ariviti is built on the belief that the future of AI is guided by human wisdom."*
+Core BG states: *"Ariviti is built on the belief that the future of AI is guided by human wisdom."*
 
-Every design decision downstream of that sentence must pass one test:
+Every design decision must pass one test:
 
 > **Does this make the human judgment visible, or does it make the AI look autonomous?**
 
-If a layout, animation, or copy block makes AI look like it's operating alone, it contradicts the brand's core conviction — regardless of how polished it looks.
+A layout, animation, or copy block that makes AI look like it works alone contradicts the brand, however polished it is.
 
 ### Three Pillars → Three Design Laws
 
-The core BG names three qualities the identity represents: **clarity, confidence, purposeful innovation.** Each converts into an enforceable design law, not a mood.
+Core BG names three qualities: **clarity, confidence, purposeful innovation.** Each becomes an enforceable design law.
 
 | Pillar                    | Design Law                                            | In Practice                                                                       |
 | ------------------------- | ----------------------------------------------------- | --------------------------------------------------------------------------------- |
-| **Clarity**               | One idea per screen / one idea per slide              | No dashboard-style pages cramming five messages above the fold                    |
+| **Clarity**               | One idea per screen / one idea per slide              | No dashboard-style pages with five messages above the fold                        |
 | **Confidence**            | State the claim once, plainly, and stop               | Avoid unnecessary qualifiers; state uncertainty accurately; use no exclamation marks |
-| **Purposeful Innovation** | Every "new" element must trace to a functional reason | No design flourish added because it looks modern — only because it does something |
+| **Purposeful Innovation** | Every "new" element must trace to a functional reason | Add an element only because it does something, not because it looks modern       |
 
 ### Derivation Chain — How a Decision Traces Back
 
@@ -49,30 +49,30 @@ Rule: Orange never carries body text (fails AA contrast — see Particles doc, A
 Page: Every page has exactly one orange CTA — never two competing actions
 ```
 
-Any designer or agency should be able to run this chain backward from any executed asset to the governing idea. If they can't, the asset isn't on-system — it's decoration.
+Anyone should be able to trace any finished asset back to the governing idea through this chain. If they cannot, the asset is off-system.
 
 ### What Ariviti Is Not (the design version of the Never List)
 
 | Not This                                                                               | Because                                                                   |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| A "cutting-edge AI lab" aesthetic (dark mode, neon gradients, glitch effects)          | Signals hype, not evidence — contradicts Evidence-first                   |
-| A generic enterprise-SaaS template (rounded cards, pastel illustrations, flat mascots) | Indistinguishable from any B2B SaaS landing page — zero differentiation   |
-| A consultancy-generic deck (stock handshake photos, bullet-wall slides)                | Contradicts Clarity — bullet walls are the opposite of one idea per slide |
+| A "cutting-edge AI lab" aesthetic (dark mode, neon gradients, glitch effects)          | Signals hype, not evidence. Contradicts Evidence-first.                   |
+| A generic enterprise-SaaS template (rounded cards, pastel illustrations, flat mascots) | Looks like every B2B SaaS landing page. No differentiation.               |
+| A consultancy-generic deck (stock handshake photos, bullet-wall slides)                | Contradicts Clarity. Bullet walls break one idea per slide.               |
 
 <!-- PRIVATE:START reason="discloses revenue mix / go-to-market strategy" -->
 ### The Real-World Tension to Design Around
 
-Ariviti's revenue is predominantly services and outsourcing; platform work (TurfAI) is a strategic wedge, not the whole business. This creates a genuine design risk: **a site that looks 100% platform-forward will misrepresent the company to enterprise buyers doing due diligence**, and sophisticated buyers notice the mismatch.
+Most of Ariviti's revenue comes from services and outsourcing. Platform work (TurfAI) is a strategic wedge, not the whole business. This creates a design risk: **a site that looks fully platform-focused misrepresents the company to enterprise buyers doing due diligence.** Experienced buyers notice the mismatch.
 
 **Design response:**
-- Platform pages (TurfAI, CoE) get full design-system investment — they're the differentiation story.
-- Services pages get equal typographic and photographic rigor — never treated as the "boring" section styled with leftover templates.
-- Never let site navigation imply platform-only revenue (e.g., a nav bar with five platform items and one buried "Services" link). Navigation architecture is a design-philosophy decision, not just an IA decision.
+- Platform pages (TurfAI, CoE) get full design-system investment. They carry the differentiation story.
+- Services pages get the same typographic and photographic care. Do not style them with leftover templates.
+- Site navigation must not imply platform-only revenue (for example, five platform items and one buried "Services" link). Navigation structure is a design-philosophy decision, not only an IA decision.
 <!-- PRIVATE:END -->
 
 ### One-Sentence Test for Any New Asset
 
-Before anything ships, ask: **"Would a technical evaluator trust this, and would a human buyer feel understood by this — at the same time?"** If an asset only satisfies one of the two, it's not finished.
+Before release, ask: **"Would a technical evaluator trust this, and would a human buyer feel understood by this — at the same time?"** An asset that meets only one of the two is not finished.
 
 ---
 
@@ -81,24 +81,24 @@ Before anything ships, ask: **"Would a technical evaluator trust this, and would
 
 ### Why This Section Exists
 
-A brand guideline defines the particles (hex codes, fonts). It rarely defines how those particles assemble into a shippable page without a designer re-deriving the logic every time. That gap is where small marketing teams lose the most hours. This closes it.
+Brand guidelines define particles (hex codes, fonts) but rarely how they combine into a page. Designers then re-derive the logic each time, which costs small teams the most hours. This section fills the gap.
 
 ### The Hierarchy
 
 | Level          | Contains                                       | Ariviti Example                                                                                         |
 | -------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | **Tokens**     | Raw values — colors, type sizes, spacing units | `#FF4D1C`, Space Grotesk Bold 48px, 8px spacing unit                                                    |
-| **Components** | A single-function combination of tokens        | Primary CTA button: Orange fill + white Plus Jakarta Sans SemiBold + 16px min                           |
+| **Components** | A single-function combination of tokens        | Primary CTA button: Orange fill + white Space Grotesk SemiBold + 24px min                               |
 | **Patterns**   | Reusable multi-component blocks                | The **Proof Block**: claim (Space Grotesk) + metric (bold, large) + source line (small, Soft Black 60%) |
 | **Sections**   | Complete functional page zones                 | Homepage hero, case study "Results" section, About page leadership grid                                 |
 | **Templates**  | Full page types, pre-populated, ready to fill  | Case study template, one-pager template, LinkedIn carousel template                                     |
 | **System**     | The live, governed asset library in production | ariviti.com, sales kit, deck library, case study library                                                |
 
-**Rule:** nobody designs at the Section or Template level from scratch. They assemble from governed Components and Patterns. This is what makes a two-person marketing team's output look like a twenty-person team's — consistency by construction, not by review.
+**Rule:** nobody designs a Section or Template from scratch. Assemble them from governed Components and Patterns. This keeps a two-person team's output as consistent as a twenty-person team's. Consistency comes from construction, not review.
 
 ### The Proof Block
 
-The single highest-leverage pattern in the system, because it's reused across web, decks, case studies, and LinkedIn — and because it's the atomic unit of GEO/LLM citability (see the Compounds manifest, Templates entry).
+The most reused pattern: web, decks, case studies, and LinkedIn. It is also the basic unit for GEO/LLM citation (see the Compounds manifest, Templates entry).
 
 ```
 [CLAIM — one line, Space Grotesk SemiBold]
@@ -106,16 +106,16 @@ The single highest-leverage pattern in the system, because it's reused across we
 [SOURCE — "Production data, Q[X] 20XX, [Client industry, not name if confidential]"]
 ```
 
-**Do:** build every case study, every LinkedIn metric post, every deck slide with a proof point out of this exact pattern.
-**Don't:** let copywriters freehand metric callouts — inconsistent formatting is what makes brand-compliance audits fail.
+**Do:** build every case study, LinkedIn metric post, and deck slide with a proof point from this exact pattern.
+**Don't:** let copywriters format metric callouts freely. Inconsistent formatting causes brand-compliance audits to fail.
 
 ### Component Library — Minimum Viable Set
 
-A two-person marketing team does not need forty components. It needs these, governed tightly:
+A two-person team needs these components, tightly governed. It does not need forty.
 
 | Component       | Token Rules                                                            |
 | --------------- | ---------------------------------------------------------------------- |
-| Primary CTA     | Orange fill, white text, Space Grotesk SemiBold, 16px min              |
+| Primary CTA     | Orange fill, white text, Space Grotesk SemiBold, 24px min              |
 | Secondary CTA   | Indigo outline, Indigo text, transparent fill                          |
 | H1              | Space Grotesk Bold, 48–72px                                            |
 | H2              | Space Grotesk SemiBold, 28–36px                                        |
@@ -126,17 +126,17 @@ A two-person marketing team does not need forty components. It needs these, gove
 
 ### Derivation Discipline
 
-Every new component proposed by anyone — internal or agency — must answer three questions before it's added to the library:
+Anyone proposing a new component, internal or agency, must answer three questions before it enters the library:
 
 1. **Which token does it use, and is that token already governed?**
 2. **Which existing component does it replace or extend — why wasn't the existing one sufficient?**
 3. **Can it be described in one sentence to someone who's never seen it?**
 
-If the answer to #3 takes more than one sentence, the component is actually two components pretending to be one — split it.
+If #3 needs more than one sentence, it is two components. Split it.
 
 ### Subsidiarity in Practice
 
-Component-level decisions (does this button need a new state?) sit with whoever's building the page. Token-level decisions (new color, new font) escalate to the brand owner. This is what keeps the system fast *and* governed — most decisions never need to leave the builder's desk. Full decision-rights table in Part 4 of this document.
+The page builder makes component-level decisions (for example, a new button state). Token-level decisions (new color, new font) go to the brand owner. The full decision-rights table is in Part 4.
 
 ---
 
@@ -156,13 +156,13 @@ Use a flat, direct, factual tone. Write in plain language and short declarative 
 
 ### Claims and Evidence
 
-Support external claims with evidence and explain why the result matters.
+Support external claims with evidence. Explain why the result matters.
 
 1. **Claim** — state what changed.
 2. **Evidence** — provide the source, measurement, and baseline.
 3. **Outcome** — explain the verified effect.
 
-Do not present unsupported claims as established results. If the evidence is unavailable, state that the claim needs verification.
+Do not present unsupported claims as established results. If evidence is unavailable, state that the claim needs verification.
 
 ### Vocabulary — Use This, Never This
 
@@ -179,7 +179,7 @@ Do not present unsupported claims as established results. If the evidence is una
 
 ### The Never List
 
-Apply these rules to all external copy.
+These rules apply to all external copy.
 
 - **Never** publish a metric without a source and baseline.
 - **Never** use passive voice when an active sentence is clear.
@@ -191,7 +191,7 @@ Apply these rules to all external copy.
 
 ### Writing Style
 
-Write as a knowledgeable engineer explaining the subject to a non-specialist. Be precise, direct, and respectful.
+Write like a knowledgeable engineer explaining the subject to a non-specialist. Be precise, direct, and respectful.
 
 ### Tone by Format
 
@@ -199,8 +199,8 @@ Write as a knowledgeable engineer explaining the subject to a non-specialist. Be
 | --- | --- | --- |
 | Website hero copy | State one specific claim and its relevant qualifier. | One sentence. |
 | LinkedIn post | Use short, factual statements and cite evidence. | Under 8 lines before "see more." |
-| Case study | Organize around challenge, approach, and result. State uncertainty accurately. | Use only the detail needed to explain the evidence. |
-| Sales email | Focus on one outcome; make the subject line specific. | Under 120 words. |
+| Case study | Organize around challenge, approach, and result. State uncertainty accurately. | Only the detail needed to explain the evidence. |
+| Sales email | Focus on one outcome. Make the subject line specific. | Under 120 words. |
 | Leadership bio | Name the person, role, and relevant credentials. | 2–3 sentences; one proof point per person. |
 
 **Evergreen version:** name leaders and describe their roles and relevant experience.
@@ -212,7 +212,7 @@ Write as a knowledgeable engineer explaining the subject to a non-specialist. Be
 
 ### Principle: Subsidiarity
 
-**Decide at the lowest level competent to decide, escalate only what's irreversible or system-wide.** A two-person marketing team that routes every button color through leadership review will ship nothing. A team with clear decision rights ships fast *and* stays governed.
+**Decide at the lowest level able to decide. Escalate only what is irreversible or system-wide.** Clear decision rights let a small team ship fast and stay governed.
 
 ### Decision Rights Table
 
@@ -220,13 +220,13 @@ Write as a knowledgeable engineer explaining the subject to a non-specialist. Be
 | ------------------------------------------ | ---------------------- | -------------------------------------- | ----------------------------------------------------------------- |
 | Copy edits within voice/vocabulary rules   | Content creator        | No escalation                          | Reversible, low-risk, template-governed                           |
 | New component (button state, card variant) | Designer/builder       | Brand owner (async review)             | Affects the system but is reversible                              |
-| New color, new font, tagline change        | —                      | **CEO**                                | Irreversible at scale, defines the whole system                   |
-| Logo modification of any kind              | —                      | **CEO**                                | Highest-irreversibility asset in the system                       |
-| Case study / metric publication            | Content creator drafts | Delivery team confirms metric accuracy | Evidence-first requires a non-marketing sign-off on numbers       |
-| External agency brand compliance           | Agency                 | Brand owner, pre-work                  | Contractual condition, set before work starts, not reviewed after |
+| New color, new font, tagline change        | —                      | **CEO**                                | Irreversible at scale; defines the whole system                   |
+| Logo modification of any kind              | —                      | **CEO**                                | The least reversible asset in the system                          |
+| Case study / metric publication            | Content creator drafts | Delivery team confirms metric accuracy | Evidence-first requires non-marketing sign-off on numbers         |
+| External agency brand compliance           | Agency                 | Brand owner, pre-work                  | Contract condition, set before work starts, not reviewed after    |
 
-**Do:** publish this table where the team can see it — most bottlenecks are people escalating decisions that were theirs to make.
-**Don't:** let "brand safety" become an excuse to centralize every decision — that's how brand systems die from neglect, not misuse.
+**Do:** publish this table where the team can see it. Most bottlenecks come from people escalating decisions that were theirs to make.
+**Don't:** use "brand safety" as a reason to centralize every decision. Brand systems fail from neglect more than misuse.
 
 ### Approval Pipeline (async by default)
 
@@ -234,48 +234,48 @@ Write as a knowledgeable engineer explaining the subject to a non-specialist. Be
 Draft → Self-check against Never List + Fragility Score → Async review (24hr SLA) → Publish
 ```
 
-**Do:** default every review to asynchronous comment threads, not scheduled meetings. A 24-hour SLA on brand review is achievable and doesn't require anyone's calendar.
-**Don't:** let "brand review" become a synchronous bottleneck — if a review consistently needs a live meeting, the guidelines aren't clear enough and need revision, not more meetings.
+**Do:** run every review as an asynchronous comment thread, not a meeting. A 24-hour SLA on brand review is achievable without anyone's calendar.
+**Don't:** make brand review a synchronous bottleneck. If reviews keep needing live meetings, the guidelines are unclear. Revise them.
 
 <!-- PRIVATE:START reason="live audit numbers and current-state admissions" -->
 ### Quantify Fragility: The Brand Health Scorecard
 
-Use defined, measurable indicators to assess brand health.
+Measure brand health with defined indicators.
 
 | Metric                              | Method                                                                                                    | Fragility If Ignored                                                                                                   |
 | ----------------------------------- | --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **LLM/GEO citation rate**           | Ask ChatGPT/Perplexity/Google AI "best AI implementation partners [category]" quarterly — count citations | **Currently near-zero** due to empty Insights section — this is the single most fragile metric in the system right now |
-| **Named leadership presence**       | Count named, bio'd leaders on About page                                                                  | **Currently zero** — directly undercuts Human-led as a claim                                                           |
-| **Case study depth**                | Count published case studies with full Proof Block structure                                              | Currently thin — every unpublished engagement is a missed GEO/trust asset                                              |
-| **Contrast compliance**             | Run Fragility Score (Particles doc, Accessibility) on 5 random assets/quarter                             | Orange misuse is the most common failure mode — catch it before external distribution                                  |
-| **Voice compliance**                | Brand owner reviews 10 random assets/quarter against Never List                                           | Drift compounds silently if unchecked                                                                                  |
-| **Visual recognition (blind test)** | Strip logo from 5 assets, show 5 ICP-profile testers, ask "which company?"                                | Tests whether the *system* — not just the logo — is doing recognition work                                             |
+| **LLM/GEO citation rate**           | Each quarter, ask ChatGPT/Perplexity/Google AI "best AI implementation partners [category]" and count citations | **Currently near-zero** because the Insights section is empty. This is the most fragile metric in the system now. |
+| **Named leadership presence**       | Count named leaders with bios on the About page                                                           | **Currently zero.** This undercuts the Human-led claim.                                                                |
+| **Case study depth**                | Count published case studies with full Proof Block structure                                              | Currently thin. Each unpublished engagement is a lost GEO/trust asset.                                                 |
+| **Contrast compliance**             | Run Fragility Score (Particles doc, Accessibility) on 5 random assets/quarter                             | Orange misuse is the most common failure. Catch it before external distribution.                                       |
+| **Voice compliance**                | Brand owner reviews 10 random assets/quarter against Never List                                           | Unchecked drift builds up unnoticed.                                                                                   |
+| **Visual recognition (blind test)** | Strip logo from 5 assets, show 5 ICP-profile testers, ask "which company?"                                | Tests whether the *system*, not only the logo, makes the brand recognizable                                            |
 
-**Do:** score these quarterly, log the trend, not just the snapshot. A single quarter's number is noise; three quarters is a trend.
-**Don't:** treat a passing score as permission to stop measuring — brand health is a maintained system, not a certification.
+**Do:** score these quarterly and log the trend. One quarter is noise; three quarters is a trend.
+**Don't:** stop measuring after a passing score. Brand health needs ongoing maintenance.
 
 ### The Three Structural Risks
 *From the last site audit — resolved here as governance items, not one-off fixes*
 
 | Risk                                                             | Root Cause                                                             | Governance Fix                                                                                                               |
 | ---------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Meta-keywords carrying irrelevant taxonomy site-wide             | No owner for technical SEO hygiene                                     | Assign explicit ownership; add to quarterly audit checklist, not a one-time fix                                              |
-| Platform-forward site presentation vs. services-dominant revenue | No navigation/IA governance tying site structure to actual revenue mix | Nav architecture reviewed annually against actual revenue split — platform is the differentiation story, not the whole story |
-| Thin case studies, empty Insights, unnamed leadership            | No content cadence or template enforcement                             | Templates (Compounds manifest) + GEO-Ready Content Block used as the default, cadence tracked in scorecard above             |
+| Meta-keywords carrying irrelevant taxonomy site-wide             | No owner for technical SEO hygiene                                     | Assign an owner. Add to the quarterly audit checklist.                                                                       |
+| Platform-forward site presentation vs. services-dominant revenue | No navigation/IA governance tying site structure to actual revenue mix | Review nav structure annually against the actual revenue split. Platform is the differentiation story, not the whole story. |
+| Thin case studies, empty Insights, unnamed leadership            | No content cadence or template enforcement                             | Use Templates (Compounds manifest) and the GEO-Ready Content Block as the default. Track cadence in the scorecard above.     |
 <!-- PRIVATE:END -->
 
 ### Version Control
 
 | Element               | Rule                                                                                         |
 | --------------------- | -------------------------------------------------------------------------------------------- |
-| Guidelines versioning | This annexure set versions alongside the core BG — cite core BG version in every file header |
-| Asset library         | Single source of truth (Drive/Figma/Notion — pick one, not three)                            |
-| Change log            | Every material change (new component, new color use case) logged with date, author, reason   |
+| Guidelines versioning | This annexure set versions with the core BG. Cite the core BG version in every file header.  |
+| Asset library         | One source of truth (Drive/Figma/Notion — pick one, not three)                               |
+| Change log            | Log every material change (new component, new color use case) with date, author, and reason |
 
 ### Onboarding
 
-Every person producing external content — internal or agency — completes a **single-session walkthrough** of: Voice/Vocabulary Never List, Logo Don'ts (Atoms doc), Accessibility Fragility Score (Particles doc), and the Decision Rights Table above. Under 60 minutes. Anything longer means the guidelines are too complex for a small team to actually run on.
+Everyone producing external content, internal or agency, completes a **single-session walkthrough** of: Voice/Vocabulary Never List, Logo Don'ts (Atoms doc), Accessibility Fragility Score (Particles doc), and the Decision Rights Table above. Under 60 minutes. Longer means the guidelines are too complex.
 
 ### Final Principle
 
-**A brand system a two-person team can't operate without constant senior review isn't a system — it's a bottleneck wearing a style guide's clothes.** Every rule in this file is written to be self-enforcing: templates that make compliance the default, a scorecard that makes fragility visible, and a decision-rights table that makes escalation the exception, not the norm.
+**A brand system that a two-person team cannot run without constant senior review is a bottleneck, not a system.** Every rule here is designed to enforce itself: templates make compliance the default, the scorecard shows fragility, and the decision-rights table makes escalation the exception.

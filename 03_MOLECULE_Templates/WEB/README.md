@@ -1,9 +1,6 @@
 # Ariviti Web Component Library
 
-Framework-agnostic UI primitives for Ariviti digital properties (site, app,
-internal tools). React and Vue implementations render pixel-identical output
-because both consume the same `tokens/components.css` — there is exactly one
-source of visual truth, not two component systems that can drift apart.
+Framework-agnostic UI components for Ariviti's site, app, and internal tools. React and Vue versions render identical output because both use the same `tokens/components.css`.
 
 ## Structure
 
@@ -58,10 +55,7 @@ import Card from "./vue/Card.vue";
 </template>
 ```
 
-Both frameworks import `tokens/components.css` automatically from within each
-component file — you do not need to import it separately, though doing so
-once globally (e.g. in your app's root layout) avoids duplicate `<style>`
-injection when many components are used on one page.
+Each component file imports `tokens/components.css` itself. If a page uses many components, import it once globally (for example, in the root layout) to avoid duplicate `<style>` injection.
 
 ## Components in this release
 
@@ -70,26 +64,16 @@ injection when many components are used on one page.
 | **Button** | primary, secondary, ghost · sm/md/lg · disabled |
 | **Card** | static or interactive (hover-lift), optional eyebrow/title |
 | **Badge** | neutral, brand, info, success, warning, danger |
-| **TextField** | label, helper text, error state, required marker — full ARIA wiring |
+| **TextField** | label, helper text, error state, required marker, full ARIA wiring |
 | **Nav** | brand mark, link list with active state, action slot |
-| **Alert** | info, success, warning, danger — icon + title + body |
+| **Alert** | info, success, warning, danger · icon + title + body |
 
 ## Design tokens
 
-`tokens.css` defines primitives (`--ariviti-orange-500`, `--ariviti-indigo-700`,
-etc.) and semantic aliases components actually consume (`--color-brand-primary`,
-`--color-text-secondary`, etc.). Extending the palette or retheming happens by
-editing token values only — never by editing component CSS directly.
+`tokens.css` defines primitives (`--ariviti-orange-500`, `--ariviti-indigo-700`, etc.) and the semantic aliases components use (`--color-brand-primary`, `--color-text-secondary`, etc.). To extend the palette or retheme, edit token values only. Never edit component CSS.
 
-Fonts (Space Grotesk / Plus Jakarta Sans) are referenced by name with a
-system-font fallback stack. Load the actual webfonts in your app's `<head>`
-(e.g. via Google Fonts or self-hosted `@font-face`) — this library does not
-inject font-loading itself, so it stays framework- and build-tool-agnostic.
+Fonts (Space Grotesk / Plus Jakarta Sans) are referenced by name, with a system-font fallback. Load the webfonts in your app's `<head>` (for example, Google Fonts or self-hosted `@font-face`). The library does not load fonts, so it works with any framework or build tool.
 
 ## Known limitation in this QA pass
 
-The static demo screenshot (rendered via wkhtmltoimage, a legacy WebKit
-engine) shows the nav links running together without visible gaps — that
-engine predates CSS flexbox `gap` support (added to real browsers ~2020).
-Every current browser (Chrome, Firefox, Safari, Edge) renders `.ar-nav__links`
-with correct spacing; this is a QA-tool artifact, not a code defect.
+The static demo screenshot shows the nav links with no gaps. It was rendered with wkhtmltoimage, a legacy WebKit engine without CSS flexbox `gap` support (browsers added it around 2020). Current browsers (Chrome, Firefox, Safari, Edge) render `.ar-nav__links` correctly. This is a QA-tool issue, not a code defect.

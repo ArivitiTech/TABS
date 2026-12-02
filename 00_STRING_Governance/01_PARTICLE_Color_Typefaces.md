@@ -5,8 +5,7 @@
 
 - [Download Typefaces](/01_PARTICLE_Typefaces)
 
-Particles are the raw, indivisible values — hex codes, type scales, contrast ratios. Every component in the system (see Strings → Atomic Design Methodology) is built by naming a purposeful application of these particles. Get this file wrong and every downstream asset inherits the error.
-)
+Particles are the base values: hex codes, type scales, contrast ratios. Every component is built from them (see Strings → Atomic Design Methodology). An error here spreads to every asset.
  
 ---
 
@@ -17,26 +16,26 @@ Particles are the raw, indivisible values — hex codes, type scales, contrast r
 
 | Swatch             | Hex       | RGB           | Approx. CMYK*    | Role                                                  |
 | ------------------ | --------- | ------------- | ---------------- | ----------------------------------------------------- |
-| **Vibrant Orange** | `#FF4D1C` | 255, 77, 28   | 0 / 82 / 100 / 0 | Primary — energy, momentum, action                    |
+| **Vibrant Orange** | `#FF4D1C` | 255, 77, 28   | 0 / 82 / 100 / 0 | Primary — energy, action                              |
 | **Royal Indigo**   | `#3B3EA9` | 59, 62, 169   | 78 / 76 / 0 / 0  | Primary — trust, precision, technology                |
 | **Dark Indigo**    | `#1E1669` | 30, 22, 105   | 90 / 96 / 0 / 30 | Depth variant — headers on light, backgrounds on dark |
 | **Soft Black**     | `#2E2E2E` | 46, 46, 46    | 0 / 0 / 0 / 88   | Anchor — never pure `#000000`                         |
 | **White**          | `#FFFFFF` | 255, 255, 255 | 0 / 0 / 0 / 0    | Secondary — clarity, space, focus                     |
 
-*CMYK values are approximate sRGB conversions for internal reference only. **Before any offset print run, get a professional Pantone/CMYK match from your printer** — screen-to-print color shift is real and this table is not a substitute for a physical proof.
+*CMYK values are approximate sRGB conversions for internal use. **Before any offset print run, get a professional Pantone/CMYK match from your printer.** This table does not replace a physical proof.
 
 ### Usage Ratio (default page composition)
 
-- **White / near-white:** ~65–75% of any layout — this is the "clarity" pillar made literal
+- **White / near-white:** ~65–75% of any layout
 - **Royal Indigo:** ~15–25% — headers, primary text, structural elements
-- **Vibrant Orange:** ~5–10% — CTAs and accents only, never a dominant field color
+- **Vibrant Orange:** ~5–10% — CTAs and accents only. Never the main field color.
 - **Soft Black:** body text and fine structural lines
 
-**Do:** treat Orange as a spice, not a base — if more than 10% of a layout is orange, you've built a warning page, not a brand page.
+**Do:** use Orange as an accent, not a base. A layout that is more than 10% orange reads as a warning.
 
 ### Tints & Shades
 
-For UI states (hover, disabled, background fields) — generate programmatically, don't eyeball:
+Use for UI states (hover, disabled, background fields). Generate in code, not by eye.
 
 | Color          | 20% tint (on white) | 50% tint  | 80% shade (toward black) |
 | -------------- | ------------------- | --------- | ------------------------ |
@@ -44,35 +43,35 @@ For UI states (hover, disabled, background fields) — generate programmatically
 | Vibrant Orange | `#FFE0D3`           | `#FFA687` | `#331000`                |
 | Soft Black     | `#E9E9E9`           | `#979797` | `#090909`                |
 
-**Use case:** Indigo 20% tint = card backgrounds and hover states. Never use Orange tints for large backgrounds — even at 20%, orange fields fight legibility of Indigo text.
+**Use case:** Indigo 20% tint is for card backgrounds and hover states. Do not use Orange tints for large backgrounds. Even at 20%, they reduce Indigo text legibility.
 
 ### Pairing Matrix
 *Cross-referenced with the verified contrast data in Part 3 of this document*
 
-| Combination                           | Verdict               | Use Case                                            |
-| ------------------------------------- | --------------------- | --------------------------------------------------- |
-| Indigo text on White                  | ✓ Excellent (8.58:1)  | Default body/heading pairing                        |
-| Soft Black text on White              | ✓ Excellent (13.58:1) | Long-form body copy                                 |
-| White text on Indigo                  | ✓ Excellent (8.58:1)  | Dark section headers, dividers                      |
-| White text on Soft Black              | ✓ Excellent (13.58:1) | Footers, dark UI                                    |
-| Orange CTA (white text) on White page | ✓ Pass at 24px+ only  | Primary buttons — large label required              |
-| **Orange on Indigo**                  | ✗ **Never** (2.59:1)  | Forbidden in any context                            |
-| Orange as small text/icon anywhere    | ✗ Avoid               | Reserve orange for large-scale, short elements only |
+| Combination                           | Verdict               | Use Case                                 |
+| ------------------------------------- | --------------------- | ---------------------------------------- |
+| Indigo text on White                  | ✓ Excellent (8.58:1)  | Default body/heading pairing             |
+| Soft Black text on White              | ✓ Excellent (13.58:1) | Long-form body copy                      |
+| White text on Indigo                  | ✓ Excellent (8.58:1)  | Dark section headers, dividers           |
+| White text on Soft Black              | ✓ Excellent (13.58:1) | Footers, dark UI                         |
+| Orange CTA (white text) on White page | ✓ Pass at 24px+ only  | Primary buttons — large label required   |
+| **Orange on Indigo**                  | ✗ **Never** (2.59:1)  | Not allowed in any context               |
+| Orange as small text/icon anywhere    | ✗ Avoid               | Use orange only for large, short elements |
 
 ### Gradients
 
-Core BG's "Don'ts" page prohibits gradients **on the logo mark**. It does not authorize free gradient use elsewhere — the cover treatments in the core deck (Indigo-to-black diagonal gradients) are agency-produced backgrounds, not a general license.
+Core BG's "Don'ts" page bans gradients **on the logo mark**. That does not permit gradients elsewhere. The Indigo-to-black diagonal gradients on the core deck covers are agency backgrounds, not a general license.
 
-**Do:** if a gradient background is needed (event backdrop, deck cover), use Royal Indigo → Dark Indigo → Soft Black only, diagonal, subtle — matching the agency's own cover treatment.
-**Don't:** introduce Orange into any gradient, or let anyone outside the brand owner originate a new gradient direction without sign-off.
+**Do:** for a gradient background (event backdrop, deck cover), use only Royal Indigo → Dark Indigo → Soft Black, diagonal and subtle, as on the agency cover.
+**Don't:** add Orange to any gradient. Only the brand owner can approve a new gradient direction.
 
 ### File Formats to Maintain
 
-A minimum viable, low-maintenance asset kit:
+Keep this minimum asset kit:
 
 - `.ase` (Adobe swatch) for Illustrator/Photoshop/InDesign
 - CSS custom properties (`--ariviti-orange: #FF4D1C;` etc.) for all web/product work — see the Molecules manifest
-- Figma shared color styles, published from one source library — never recreated per file
+- Figma shared color styles, published from one source library. Do not recreate them per file.
 
 
 
@@ -83,16 +82,16 @@ A minimum viable, low-maintenance asset kit:
 
 ### The Three-Font Rule
 
-Core BG defines three fonts with three distinct, non-overlapping jobs. The single most common brand-compliance failure in any small marketing team is fonts drifting between jobs.
+Core BG defines three fonts, each with one separate job. The most common compliance failure is a font used for the wrong job.
 
-| Font                  | Job                | Never Used For                                                                           |
-| --------------------- | ------------------ | ---------------------------------------------------------------------------------------- |
-| **Chillax**           | Logo wordmark only | Headings, body, decks, anywhere outside the locked logo file                             |
-| **Space Grotesk**     | Headings / display | Body copy, long-form text (its geometric character fatigues the eye at paragraph length) |
-| **Plus Jakarta Sans** | Body copy          | Headlines, display type (too neutral to carry brand presence at large sizes)             |
+| Font                  | Job                | Never Used For                                                         |
+| --------------------- | ------------------ | ---------------------------------------------------------------------- |
+| **Chillax**           | Logo wordmark only | Headings, body, decks, anywhere outside the locked logo file           |
+| **Space Grotesk**     | Headings / display | Body copy, long-form text (its geometric shapes tire the eye in paragraphs) |
+| **Plus Jakarta Sans** | Body copy          | Headlines, display type (too neutral at large sizes)                   |
 
-**Do:** treat Chillax as a locked asset inside the logo file — never install it as a working typeface for content teams.
-**Don't:** let a designer "match the vibe" with a geometric-sans lookalike (e.g., Poppins, Sora) when Space Grotesk isn't available in a tool. Install the real font. Substitution is how brand drift starts.
+**Do:** keep Chillax locked inside the logo file. Do not install it as a working typeface for content teams.
+**Don't:** use a lookalike geometric sans (e.g., Poppins, Sora) when Space Grotesk is not available in a tool. Install the real font.
 
 ### Type Scale
 
@@ -100,31 +99,31 @@ Core BG defines three fonts with three distinct, non-overlapping jobs. The singl
 | -------------------------- | ----------------- | ------------- | ----------- | ---------- |
 | H1 / Display               | Space Grotesk     | Bold 700      | 48–72px     | 36pt       |
 | H2                         | Space Grotesk     | SemiBold 600  | 28–36px     | 24pt       |
-| H3                         | Plus Jakarta Sans | ExtraBold 800 | 22–26px     | 18pt       |
+| H3                         | Space Grotesk     | Bold 700      | 22–26px     | 18pt       |
 | Body                       | Plus Jakarta Sans | Regular 400   | 16–18px min | 11pt min   |
 | Pull quotes / testimonials | Plus Jakarta Sans | Medium 500    | 20–24px     | 16pt       |
 | Captions / metadata        | Plus Jakarta Sans | Regular 400   | 13–14px     | 9pt        |
 
-**Line height:** 1.6 for body, 1.15 for headings — tighter headings read as confident (Strings → Design Philosophy pillar), looser body reads as clear.
+**Line height:** 1.6 for body, 1.15 for headings. Tight headings read as confident (Strings → Design Philosophy pillar); loose body reads as clear.
 
-**Note on emphasis:** no weight or role in this system uses italics. Emphasis is carried by weight (bold), color (Orange for kickers), or size — never by slant. This applies everywhere, including HTML/email templates in the Compounds manifest.
+**Note on emphasis:** the system does not use italics. Show emphasis with weight (bold), color (Orange for kickers), or size. This applies everywhere, including HTML/email templates in the Compounds manifest.
 
 ### Numerals & Metrics
 
 Metric typography supports the Evidence-first voice (Strings → Voice, Tone & Vocabulary).
 
-- Use **Space Grotesk Bold** for standalone large metrics (proof blocks, stat callouts) — the geometric weight gives numbers visual authority distinct from surrounding body copy.
-- Use **Plus Jakarta Sans** for inline numbers within body sentences — switching fonts mid-sentence for a single digit is a common over-engineering mistake; don't do it.
-- Never use a monospace font for data unless a future brand decision explicitly introduces one. The current system has no mono font — don't invent one under deadline pressure.
+- Use **Space Grotesk Bold** for standalone large metrics (proof blocks, stat callouts). It sets numbers apart from body copy.
+- Use **Plus Jakarta Sans** for numbers inside body sentences. Do not switch fonts mid-sentence for a number.
+- Do not use a monospace font for data. The system has no mono font unless a future brand decision adds one.
 
 ### Do / Don't
 
-| Do                                                                                                                       | Don't                                                                                                               |
-| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| Load both fonts as web fonts with proper fallback stacks (`Space Grotesk, sans-serif` / `Plus Jakarta Sans, sans-serif`) | Fall back silently to system fonts — Arial/Calibri substitution is a brand violation, not a technical inconvenience |
-| Keep body text at 16px minimum on every surface, no exceptions                                                           | Shrink body copy to fit a layout — resize the layout instead                                                        |
-| Use weight and size to create hierarchy                                                                                  | Use color alone to create hierarchy (fails accessibility, see Part 3 below)                                         |
-| Left-align body text                                                                                                     | Justify body text (creates uneven word-spacing "rivers," reads as low-budget)                                       |
+| Do                                                                                                                       | Don't                                                                                |
+| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| Load both fonts as web fonts with proper fallback stacks (`Space Grotesk, sans-serif` / `Plus Jakarta Sans, sans-serif`) | Fall back silently to system fonts. Arial/Calibri substitution is a brand violation. |
+| Keep body text at 16px minimum on every surface, no exceptions                                                           | Shrink body copy to fit a layout. Resize the layout instead.                         |
+| Use weight and size to create hierarchy                                                                                  | Use color alone to create hierarchy (fails accessibility, see Part 3 below)          |
+| Left-align body text                                                                                                     | Justify body text (it creates uneven word spacing)                                   |
 
 ---
 
@@ -132,11 +131,11 @@ Metric typography supports the Evidence-first voice (Strings → Voice, Tone & V
 
 ### Why This Section Is Non-Optional
 
-Accessibility is not a legal checkbox layered on top of the brand — it *is* brand architecture. A color pairing that fails contrast fails the "Clarity" pillar (Strings → Design Philosophy) for a meaningful share of real readers, regardless of how it looks to the designer choosing it.
+Accessibility is part of the brand, not a legal add-on. A pairing that fails contrast fails the "Clarity" pillar (Strings → Design Philosophy) for many readers.
 
 ### Verified Contrast Ratios (WCAG 2.1)
 
-Calculated directly from the core BG hex values in Part 1 above — not estimated.
+Calculated from the core BG hex values in Part 1 above. These are not estimates.
 
 | Pairing                               | Ratio       | Normal Text (needs 4.5:1) | Large Text 24px+ (needs 3:1) |
 | ------------------------------------- | ----------- | ------------------------- | ---------------------------- |
@@ -149,33 +148,33 @@ Calculated directly from the core BG hex values in Part 1 above — not estimate
 
 ### The Load-Bearing Rule
 
-**Vibrant Orange is a large-scale, short-text-only color.** It is your most energetic brand asset and your least accessible one — the guidelines' "energy and momentum" color is, by the physics of the color itself, unsuitable for anything read at length.
+**Use Vibrant Orange only for large, short text.** It is the brand's most energetic and least accessible color. Do not use it for anything read at length.
 
-| Use Orange For                               | Never Use Orange For                                                |
-| -------------------------------------------- | ------------------------------------------------------------------- |
-| CTA buttons (short label, large type, 24px+) | Body copy, at any size                                              |
-| Large display numerals in proof blocks       | Data labels, captions, legal/fine print                             |
-| Icon accents, dividers, underlines           | Text on Royal Indigo background — 2.59:1 is a hard fail at any size |
-| Logo, brand marks                            | Small UI text — form labels, error messages, table headers          |
+| Use Orange For                               | Never Use Orange For                                       |
+| -------------------------------------------- | ---------------------------------------------------------- |
+| CTA buttons (short label, large type, 24px+) | Body copy, at any size                                     |
+| Large display numerals in proof blocks       | Data labels, captions, legal/fine print                    |
+| Icon accents, dividers, underlines           | Text on Royal Indigo background — 2.59:1 fails at any size |
+| Logo, brand marks                            | Small UI text — form labels, error messages, table headers |
 
-**Do:** pair Orange CTAs with white or near-white backgrounds and keep the label under 4 words at 24px+.
-**Don't:** ever place Orange text on Indigo — this combination fails at every text size and should be flagged automatically in any design-review checklist.
+**Do:** put Orange CTAs on white or near-white backgrounds. Keep the label under 4 words at 24px+.
+**Don't:** place Orange text on Indigo. It fails at every text size. Flag it automatically in any design-review checklist.
 
 ### Standards Checklist
 
-| Standard            | Requirement                                            | Ariviti Application                                                                                                                                     |
-| ------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| WCAG 2.1 AA         | 4.5:1 normal text, 3:1 large text                      | Use Indigo, Dark Indigo, or Soft Black for all body/UI text. Orange reserved per table above.                                                           |
-| Minimum font size   | 16px web body / 11pt print                             | Enforced in the Type Scale token set (Part 2) — no manual overrides                                                                                     |
-| Alt text            | Every image, descriptive                               | Format: `[Subject] doing [action] — [context]. Ariviti brand photograph.` (see Atoms doc, Photography)                                                  |
-| Keyboard navigation | All interactive elements reachable and visibly focused | Verify before every page launch — add to the launch checklist, not a post-launch audit                                                                  |
-| Video captions      | All video content captioned                            | Human-reviewed before publishing, not auto-caption-only                                                                                                 |
-| Color-blind safety  | Never color alone conveys meaning                      | Every status indicator pairs color with an icon or label — e.g., a "validated" badge always carries a ✓ or the word "Verified," never just a green fill |
-| Data visualization  | Max 3 colors per chart, always labeled                 | Orange + Indigo + Soft Black is the default 3-color chart palette; label every series directly, don't rely on a legend alone                            |
+| Standard            | Requirement                                            | Ariviti Application                                                                                                              |
+| ------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| WCAG 2.1 AA         | 4.5:1 normal text, 3:1 large text                      | Use Indigo, Dark Indigo, or Soft Black for all body/UI text. Limit Orange per the table above.                                   |
+| Minimum font size   | 16px web body / 11pt print                             | Enforced in the Type Scale token set (Part 2). No manual overrides.                                                              |
+| Alt text            | Every image, descriptive                               | Format: `[Subject] doing [action] — [context]. Ariviti brand photograph.` (see Atoms doc, Photography)                           |
+| Keyboard navigation | All interactive elements reachable and visibly focused | Check before every page launch. Add it to the launch checklist, not a post-launch audit.                                         |
+| Video captions      | All video content captioned                            | A person reviews captions before publishing. Auto-captions alone are not enough.                                                 |
+| Color-blind safety  | Never color alone conveys meaning                      | Pair every status color with an icon or label. Example: a "validated" badge carries a ✓ or the word "Verified," not just a green fill. |
+| Data visualization  | Max 3 colors per chart, always labeled                 | Default chart palette: Orange + Indigo + Soft Black. Label every series directly. Do not rely on a legend alone.                  |
 
 ### The Fragility Score
 
-A quick self-audit for any new asset — score 0 (fail) or 1 (pass) per item, sum out of 6:
+Self-audit any new asset. Score 0 (fail) or 1 (pass) per item, out of 6:
 
 1. Body/UI text meets 4.5:1 contrast
 2. No Orange-on-Indigo anywhere
@@ -184,6 +183,6 @@ A quick self-audit for any new asset — score 0 (fail) or 1 (pass) per item, su
 5. Font size ≥16px web / 11pt print, no exceptions
 6. Chart/visualization uses ≤3 colors, all labeled
 
-**5–6/6:** ship it. **3–4/6:** fix before external distribution. **0–2/6:** the asset is not brand-compliant regardless of how it looks — send it back.
+**5–6/6:** ship it. **3–4/6:** fix before external distribution. **0–2/6:** the asset is not brand-compliant. Send it back.
 
-This score is referenced directly in the Brand Health Scorecard (Strings → Implementation & Governance) as the quarterly audit mechanism.
+The Brand Health Scorecard (Strings → Implementation & Governance) uses this score for the quarterly audit.
