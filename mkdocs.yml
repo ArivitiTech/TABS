@@ -30,16 +30,7 @@ nav:
   - Atoms / Core Logos & Images: 00_STRING_Governance/02_ATOMS_Logos_Imagery.md
   - Molecules / Other Logos & Templates: 00_STRING_Governance/03_MOLECULE_Logos_Templates.md
   - Compounds / References: 00_STRING_Governance/04_COMPOUND_Identity_References.md
-  - Downloads:
-    - Strings / Brand Guidelines: 00_STRING_Governance/README.md
-    - Particles / Color Swatches: 01_PARTICLE_Color/README.md
-    - Particles / Typefaces: 01_PARTICLE_Typefaces/README.md
-    - Atoms / Primary Logos: 02_ATOM_Logo_Core/README.md
-    - Atoms / Iconography: 02_ATOM_Icons/README.md
-    - Atoms / Imagery: 02_ATOM_Photography/README.md
-    - Molecules / Derived Logos: 03_MOLECULE_Logo_Derivatives/README.md
-    - Molecules / Core Templates: 03_MOLECULE_Templates/README.md
-    - Compounds / Reference Templates: 04_COMPOUND_References/README.md
+  - Downloads: downloads.md
 
 extra:
   cdn_url: "https://cdn.ariviti.com/tabs"

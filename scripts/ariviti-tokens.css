@@ -240,3 +240,10 @@ nav .md-nav ul ul ul>li>a {
   padding: 0.5rem 0.75rem;
   border-bottom: 1px solid var(--ariviti-indigo-tint-20);
 }
+
+/* No table of contents: hide the right sidebar and the TOC copy in the mobile nav drawer. */
+.md-sidebar--secondary,
+.md-nav--primary .md-nav--secondary,
+.md-nav--primary label.md-nav__link[for="__toc"] {
+  display: none !important;
+}
