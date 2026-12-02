@@ -67,7 +67,6 @@ theme:
     - navigation.expand
     - navigation.top
     - navigation.footer
-    - toc.integrate
     - search.suggest
     - search.highlight
     - search.share
