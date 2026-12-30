@@ -11,6 +11,21 @@ Molecules are reusable template and code files. This page does not repeat brand 
 
 Check the "Governed By" column first. That document is the specification for the file.
 
+## Template Library
+
+Two styles cover PowerPoint, Word, web, and social. **Clean** is white, navy, and orange. **Magazine** is cream, charcoal, and orange. Use one style per file.
+
+| Files in `03_MOLECULE_Templates/` | Use |
+| --- | --- |
+| `00_Start_Here.md` | How to choose and use a template |
+| `Ariviti_Clean_Layout_Catalog.pdf`, `Ariviti_Magazine_Layout_Catalog.pdf` | Every PowerPoint layout, with its name |
+| `Clean/PowerPoint/`, `Magazine/PowerPoint/` | 16:9 presentation and US Letter print templates (`.potx`) |
+| `Clean/Word/`, `Magazine/Word/` | Eight document templates in each style (`.dotx`) |
+| `WEB/` | Page starters, design tokens, React and Vue components |
+| `SOCIAL/` | LinkedIn post, LinkedIn banner, Open Graph image, email signature |
+
+To create a file that the library does not cover, follow `LLMs.md` → Create a template or file.
+
 ## Template Manifest
 
 Each name in the File column is a role name. The physical files that fill each role are listed in `00_ATOMIC_TABS_Intro.md` and `Brand_System_Manifest.md`.
@@ -26,7 +41,7 @@ Each name in the File column is a role name. The physical files that fill each r
 
 ## Build Principles (apply to every molecule above)
 
-1. **No molecule adds a new value.** If a `.jsx` button needs a color not in Particles → Color Swatches, that is a token-level decision. Escalate it per the Decision Rights Table (Strings → Implementation & Governance). Do not add it in code.
+1. **No molecule adds a new value.** The template theme colors are listed in Particles → Template Theme Colors. If a `.jsx` button needs a color not in Particles → Color Swatches, that is a token-level decision. Escalate it per the Decision Rights Table (Strings → Implementation & Governance). Do not add it in code.
 2. **Every molecule meets accessibility rules.** Every component in `ariviti-components.jsx` must pass the Fragility Score (Particles → Accessibility) before merge. This covers contrast, alt text props, and keyboard focus states.
 3. **Molecules are versioned with the system, not on their own.** A `.css` token file that differs from the Particles doc is a bug. See Version Control (Strings → Implementation & Governance).
 4. **Use MJML, not raw HTML, for email.** The signature spec (Compounds doc) is a plain HTML table for readability. The production file should be MJML, which compiles to more reliable cross-client HTML than hand-written tables.

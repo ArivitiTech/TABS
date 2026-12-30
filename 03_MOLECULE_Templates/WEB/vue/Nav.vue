@@ -1,7 +1,7 @@
 <template>
   <nav class="ar-nav" aria-label="Primary">
     <a class="ar-nav__brand" :href="brandHref">
-      <span class="ar-nav__brand-accent">a</span>riviti
+      <img src="https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_dark.svg" width="130" alt="Ariviti home" />
     </a>
     <ul class="ar-nav__links">
       <li v-for="link in links" :key="link.href">

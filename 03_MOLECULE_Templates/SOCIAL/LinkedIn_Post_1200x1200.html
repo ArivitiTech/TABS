@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!--
+  Ariviti LinkedIn post, Clean style. 1200 x 1200 px.
+  1. Replace the sample text. Keep the text sizes; shorten the copy if it does not fit.
+  2. Export: chrome --headless --hide-scrollbars --window-size=1200,1200 --screenshot=out.png LinkedIn_Post_1200x1200.html
+-->
+<html lang="en"><head><meta charset="UTF-8"><title>LinkedIn post (Clean)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+  :root { --page:#FFFFFF;--panel:#F4F4F8;--dark:#1E1669;--head:#1E1669;--text:#2E2E2E;--muted:#6B6B76;--accent:#FF4D1C;--ondark:#D4D5F0;--line:#7C80E6; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1200px; height: 1200px; position: relative; overflow: hidden; background: var(--page); color: var(--text); font-family: 'Plus Jakarta Sans', sans-serif; }
+  body.bg-dark { background: var(--dark); color: #FFFFFF; }
+  .logo { position: absolute; display: block; }
+  .headline { font-family: 'Space Grotesk', sans-serif; font-weight: 700; line-height: 1.15; color: var(--head); }
+  .bg-dark .headline { color: #FFFFFF; }
+  .kicker { font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .sub { line-height: 1.5; }
+  .bg-dark .sub, .bg-dark .foot { color: var(--ondark); }
+  .rings, .fan { position: absolute; }
+  .rings .r { fill: none; stroke: var(--line); stroke-width: 1.2; opacity: 0.6; }
+  .rings .d, .fan path { fill: var(--accent); }
+  .squares { display: flex; }
+  .squares i { background: #3B3EA9; }
+  .squares i:nth-child(3n) { background: #7C80E6; }
+  .squares i:nth-child(4n+1) { background: #9D9FD4; }
+  .squares i:first-child { background: var(--accent); border-radius: 50%; }
+  .logo { top: 72px; left: 72px; width: 250px; }
+  .content { position: absolute; left: 72px; top: 400px; width: 800px; }
+  .kicker { font-size: 28px; margin-bottom: 28px; }
+  .headline { font-size: 80px; margin-bottom: 32px; }
+  .sub { font-size: 34px; }
+  .foot { position: absolute; left: 72px; bottom: 72px; font-size: 28px; }
+  .rings { width: 460px; top: -40px; right: -60px; }
+  .squares { position: absolute; left: 72px; bottom: 150px; gap: 14px; }
+  .squares i { width: 32px; height: 32px; }
+
+</style></head>
+<body class="bg-dark">
+  <svg class="rings" viewBox="0 0 400 400" aria-hidden="true"><circle class="r" cx="200" cy="200" r="198"/><circle class="r" cx="200" cy="200" r="124"/><circle class="d" cx="200" cy="124" r="19"/></svg>
+  <img class="logo" src="https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_light.svg" alt="Ariviti. Intelligence Amplified.">
+  <div class="content">
+    <p class="kicker">Practice &middot; Topic</p>
+    <h1 class="headline">Headline states one outcome</h1>
+    <p class="sub">One sentence of context. Name the source for any number.</p>
+  </div>
+  <div class="squares" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="foot">ariviti.com/page</p>
+</body>
+</html>

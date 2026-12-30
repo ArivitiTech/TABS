@@ -45,6 +45,20 @@ Use for UI states (hover, disabled, background fields). Generate in code, not by
 
 **Use case:** Indigo 20% tint is for card backgrounds and hover states. Do not use Orange tints for large backgrounds. Even at 20%, they reduce Indigo text legibility.
 
+### Template Theme Colors
+
+The Clean and Magazine templates carry these extra values. Use them only in those templates and in files built from them. Magazine uses approved palette values except its two creams, `#FAF8F2` and `#EFECE2`.
+
+| Role | Clean | Magazine |
+| --- | --- | --- |
+| Page / panel | `#FFFFFF` / `#F4F4F8` | `#FAF8F2` / `#EFECE2` |
+| Dark page | `#1E1669` | `#090909` |
+| Body / muted text | `#2E2E2E` / `#6B6B76` | `#2E2E2E` / `#2E2E2E` |
+| Accent | `#FF4D1C` | `#FF4D1C` |
+| Supporting | `#3B3EA9`, `#7C80E6`, `#FF9A7D` | `#1E1669`, `#3B3EA9`, `#9D9FD4`, `#979797` |
+
+Green, amber, and red appear only as status colors in status reports, with a text label. A file has at most one full orange page.
+
 ### Pairing Matrix
 *Cross-referenced with the verified contrast data in Part 3 of this document*
 
@@ -55,7 +69,8 @@ Use for UI states (hover, disabled, background fields). Generate in code, not by
 | White text on Indigo                  | ✓ Excellent (8.58:1)  | Dark section headers, dividers           |
 | White text on Soft Black              | ✓ Excellent (13.58:1) | Footers, dark UI                         |
 | Orange CTA (white text) on White page | ✓ Pass at 24px+ only  | Primary buttons — large label required   |
-| **Orange on Indigo**                  | ✗ **Never** (2.59:1)  | Not allowed in any context               |
+| Orange on Dark Indigo                 | ✓ Pass (4.61:1)       | Kickers and numerals on template covers  |
+| **Orange on Royal Indigo**            | ✗ **Never** (2.59:1)  | Not allowed in any context               |
 | Orange as small text/icon anywhere    | ✗ Avoid               | Use orange only for large, short elements |
 
 ### Gradients
@@ -158,7 +173,7 @@ Calculated from the core BG hex values in Part 1 above. These are not estimates.
 | Logo, brand marks                            | Small UI text — form labels, error messages, table headers |
 
 **Do:** put Orange CTAs on white or near-white backgrounds. Keep the label under 4 words at 24px+.
-**Don't:** place Orange text on Indigo. It fails at every text size. Flag it automatically in any design-review checklist.
+**Don't:** place Orange text on Royal Indigo. It fails at every text size. Flag it automatically in any design-review checklist.
 
 ### Standards Checklist
 

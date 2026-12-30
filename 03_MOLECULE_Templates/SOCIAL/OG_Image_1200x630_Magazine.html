@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--
+  Ariviti Open Graph image, Magazine style. 1200 x 630 px.
+  1. Replace the sample text. Keep the text sizes; shorten the copy if it does not fit.
+  2. Export: chrome --headless --hide-scrollbars --window-size=1200,630 --screenshot=out.png OG_Image_1200x630_Magazine.html
+-->
+<html lang="en"><head><meta charset="UTF-8"><title>Open Graph image (Magazine)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+  :root { --page:#FAF8F2;--panel:#EFECE2;--dark:#090909;--head:#090909;--text:#2E2E2E;--muted:#2E2E2E;--accent:#FF4D1C;--ondark:#EFECE2;--line:#2E2E2E; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1200px; height: 630px; position: relative; overflow: hidden; background: var(--page); color: var(--text); font-family: 'Plus Jakarta Sans', sans-serif; }
+  body.bg-dark { background: var(--dark); color: #FFFFFF; }
+  .logo { position: absolute; display: block; }
+  .headline { font-family: 'Space Grotesk', sans-serif; font-weight: 700; line-height: 1.15; color: var(--head); }
+  .bg-dark .headline { color: #FFFFFF; }
+  .kicker { font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .sub { line-height: 1.5; }
+  .bg-dark .sub, .bg-dark .foot { color: var(--ondark); }
+  .rings, .fan { position: absolute; }
+  .rings .r { fill: none; stroke: var(--line); stroke-width: 1.2; opacity: 0.6; }
+  .rings .d, .fan path { fill: var(--accent); }
+  .squares { display: flex; }
+  .squares i { background: #3B3EA9; }
+  .squares i:nth-child(3n) { background: #7C80E6; }
+  .squares i:nth-child(4n+1) { background: #9D9FD4; }
+  .squares i:first-child { background: var(--accent); border-radius: 50%; }
+  .logo { top: 56px; left: 64px; width: 200px; }
+  .content { position: absolute; left: 64px; top: 216px; width: 640px; }
+  .kicker { font-size: 24px; margin-bottom: 20px; color: var(--head); display: flex; align-items: center; gap: 14px; }
+  .kicker::before { content: ""; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); }
+  .headline { font-size: 58px; }
+  .fan { width: 500px; right: 0; bottom: 0; }
+
+</style></head>
+<body>
+  <svg class="fan" viewBox="0 0 1000 1000" aria-hidden="true"><path d="M885 998L480 991A520 520 0 0 1 495 874L888 972A115 115 0 0 0 885 998ZM891 964L467 827A560 560 0 0 1 525 703L902 939A115 115 0 0 0 891 964ZM908 931L449 585A690 690 0 0 1 566 464L928 911A115 115 0 0 0 908 931ZM934 906L512 304A850 850 0 0 1 695 206L959 893A115 115 0 0 0 934 906ZM968 889L741 96A940 940 0 0 1 967 61L996 885A115 115 0 0 0 968 889Z"/></svg>
+  <img class="logo" src="https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_dark.svg" alt="Ariviti. Intelligence Amplified.">
+  <div class="content">
+    <p class="kicker">Practice &middot; Topic</p>
+    <h1 class="headline">Page title in two or three short lines</h1>
+  </div>
+</body>
+</html>

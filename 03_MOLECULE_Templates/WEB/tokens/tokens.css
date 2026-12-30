@@ -54,7 +54,8 @@
 
   --color-text-primary:   var(--ariviti-neutral-800);
   --color-text-secondary: var(--ariviti-neutral-600);
-  --color-text-muted:     var(--ariviti-neutral-400);
+  --color-text-heading:   var(--ariviti-indigo-700);
+  --color-text-muted:     var(--ariviti-neutral-600);
   --color-text-inverse:   var(--ariviti-neutral-0);
   --color-text-on-brand:  var(--ariviti-neutral-0);
 
@@ -147,6 +148,27 @@
   --z-overlay: 300;
   --z-modal: 400;
   --z-toast: 500;
+}
+
+/* Magazine style. Clean is the default. Usage: <html data-theme="magazine"> */
+[data-theme="magazine"] {
+  --color-bg-page:        #FAF8F2;
+  --color-bg-surface:     #FAF8F2;
+  --color-bg-subtle:      #EFECE2;
+  --color-bg-inverse:     #090909;
+
+  --color-text-primary:   #2E2E2E;
+  --color-text-heading:   #090909;
+  --color-text-secondary: #2E2E2E;
+  --color-text-muted:     #2E2E2E;
+  --color-text-on-brand:  #090909;
+
+  --color-border-default: #979797;
+  --color-border-strong:  #2E2E2E;
+
+  --color-brand-primary:        #FF4D1C;
+  --color-brand-primary-hover:  #FF6A3D;
+  --color-brand-primary-active: #FF6A3D;
 }
 
 /* Respect reduced-motion preference across every component */

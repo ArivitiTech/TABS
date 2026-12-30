@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!--
+  Ariviti LinkedIn banner, Clean style. 1584 x 396 px.
+  1. Replace the sample text. Keep the text sizes; shorten the copy if it does not fit.
+  2. Export: chrome --headless --hide-scrollbars --window-size=1584,396 --screenshot=out.png LinkedIn_Banner_1584x396.html
+-->
+<html lang="en"><head><meta charset="UTF-8"><title>LinkedIn banner (Clean)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+  :root { --page:#FFFFFF;--panel:#F4F4F8;--dark:#1E1669;--head:#1E1669;--text:#2E2E2E;--muted:#6B6B76;--accent:#FF4D1C;--ondark:#D4D5F0;--line:#7C80E6; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1584px; height: 396px; position: relative; overflow: hidden; background: var(--page); color: var(--text); font-family: 'Plus Jakarta Sans', sans-serif; }
+  body.bg-dark { background: var(--dark); color: #FFFFFF; }
+  .logo { position: absolute; display: block; }
+  .headline { font-family: 'Space Grotesk', sans-serif; font-weight: 700; line-height: 1.15; color: var(--head); }
+  .bg-dark .headline { color: #FFFFFF; }
+  .kicker { font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .sub { line-height: 1.5; }
+  .bg-dark .sub, .bg-dark .foot { color: var(--ondark); }
+  .rings, .fan { position: absolute; }
+  .rings .r { fill: none; stroke: var(--line); stroke-width: 1.2; opacity: 0.6; }
+  .rings .d, .fan path { fill: var(--accent); }
+  .squares { display: flex; }
+  .squares i { background: #3B3EA9; }
+  .squares i:nth-child(3n) { background: #7C80E6; }
+  .squares i:nth-child(4n+1) { background: #9D9FD4; }
+  .squares i:first-child { background: var(--accent); border-radius: 50%; }
+  .logo { top: 84px; left: 486px; width: 220px; }
+  .sub { position: absolute; left: 486px; top: 206px; width: 560px; font-size: 26px; }
+  /* Text safe zone: x 462 to 1122. Set display to block to check it, and back to none before export. */
+  .safezone { display: none; position: absolute; border: 1px dashed #FFFFFF; top: 20px; bottom: 20px; left: 462px; right: 462px; }
+  .rings { width: 420px; top: -12px; right: 40px; }
+
+</style></head>
+<body class="bg-dark">
+  <svg class="rings" viewBox="0 0 400 400" aria-hidden="true"><circle class="r" cx="200" cy="200" r="198"/><circle class="r" cx="200" cy="200" r="124"/><circle class="d" cx="200" cy="124" r="19"/></svg>
+  <img class="logo" src="https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_light.svg" alt="Ariviti. Intelligence Amplified.">
+  <p class="sub">One line that says what you do and for whom.</p>
+  <div class="safezone"></div>
+</body>
+</html>

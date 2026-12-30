@@ -155,7 +155,7 @@ audit_allowed_phrases:
 
 ## 4. Color {#2-color-swatches-tokens}
 
-Use only these 14 values. Do not add, approximate, or invent a color. Never use `#000000`.
+Use only these 14 values. Do not add, approximate, or invent a color. Never use `#000000`. Files built from the Clean or Magazine templates also use the theme colors listed in section 10.
 
 ```css
 :root {
@@ -187,7 +187,7 @@ Use only these 14 values. Do not add, approximate, or invent a color. Never use 
 }
 ```
 
-- Orange is an accent, never a base or a large background. Do not use orange tints for large backgrounds.
+- Orange is an accent, never a base or a large background. The one exception is the full orange layouts in the templates. Do not use orange tints for large backgrounds.
 - Gradients: background only, Royal Indigo → Dark Indigo → Soft Black, diagonal and subtle. Never orange in a gradient. Never a gradient on the logo.
 - Charts: at most 3 colors (Orange, Indigo, Soft Black). Label every series directly.
 - For print, get a professional Pantone/CMYK match. The CMYK values in the spec are approximate.
@@ -234,17 +234,18 @@ WCAG 2.1 AA: 4.5:1 for normal text, 3:1 for large text (24px+).
 | Soft Black on White | 13.58:1 | Any text |
 | Vibrant Orange on White | 3.32:1 | Large text only (24px+) |
 | Vibrant Orange on Soft Black | 4.09:1 | Large text only |
+| Vibrant Orange on Dark Indigo | 4.61:1 | Kickers and numerals on dark template pages |
 | Vibrant Orange on Royal Indigo | 2.59:1 | Never |
 
 ### Rules {#the-load-bearing-rules}
 
 - Orange is for large, short elements: CTA buttons (24px+, under 4 words), large display numerals, icon accents, dividers.
-- Orange is never used for body text, data labels, captions, fine print, form labels, error messages, or table headers.
+- Orange is never used for body text, data labels, captions, fine print, form labels, error messages, or table headers. Kickers in the PowerPoint and Word templates keep their orange. In HTML, set the kicker in the text color with an orange dot before it.
 - Color never carries meaning alone. Pair it with an icon or a label.
 - Every image has descriptive alt text. Every video has human-reviewed captions.
 - Every interactive element is keyboard-reachable and visibly focused.
 
-Self-check before release (1 point each): body/UI text at 4.5:1; no orange on indigo; real alt text; non-color cue for every status; text 16px web / 11pt print minimum; charts with 3 colors or fewer, all labeled. 5–6: release. 3–4: fix first. 0–2: not compliant.
+Self-check before release (1 point each): body/UI text at 4.5:1; no orange on Royal Indigo; real alt text; non-color cue for every status; text 16px web / 11pt print minimum; charts with 3 colors or fewer, all labeled. 5–6: release. 3–4: fix first. 0–2: not compliant.
 
 ---
 
@@ -327,13 +328,46 @@ Web pages and app components use CSS classes and `--ariviti-*` custom properties
 
 ### Web components
 
-Web component library (React and Vue: Alert, Badge, Button, Card, Nav, TextField): `03_MOLECULE_Templates/WEB/`.
+Web component library (React and Vue: Alert, Badge, Button, Card, Nav, TextField): `03_MOLECULE_Templates/WEB/`. Add `data-theme="magazine"` to the root element for the Magazine style.
 
 ---
 
 ## 10. Deliverables
 
 Start from the locked template in `03_MOLECULE_Templates/` or `04_COMPOUND_References/`. Do not copy past examples.
+
+### Create a template or file (.potx, .pptx, .dotx, .docx, .html) {#create-template-or-file}
+
+Use one style per file. See every layout in `Ariviti_Clean_Layout_Catalog.pdf` and `Ariviti_Magazine_Layout_Catalog.pdf`.
+
+| | Clean (default) | Magazine |
+| --- | --- | --- |
+| Use for | Proposals, status, delivery, internal | Points of view, brochures, events, keynotes |
+| Look | White pages, soft grey cards, navy covers with two thin rings and one orange dot | Cream pages, black hairlines instead of cards, kicker above each title, charcoal covers with an orange fan |
+| Page / panel | `#FFFFFF` / `#F4F4F8` | `#FAF8F2` (Word: `#FFFFFF`) / `#EFECE2` |
+| Dark page | `#1E1669` | `#090909` |
+| Heading / body / muted text | `#1E1669` / `#2E2E2E` / `#6B6B76` | `#090909` / `#2E2E2E` / `#2E2E2E` |
+| Accent | `#FF4D1C` | `#FF4D1C` |
+| Supporting | `#3B3EA9`, `#7C80E6` | `#1E1669`, `#3B3EA9`, `#9D9FD4` |
+| Slide title / heading / body | 28 / 16 / 16pt | 32 / 16 / 16pt |
+
+Copy the nearest base file. Never start from a blank file. Paths are under `03_MOLECULE_Templates/`, also at `https://cdn.ariviti.com/tabs/03_MOLECULE_Templates/<path>`.
+
+| Output | Base file (`<Style>` is `Clean` or `Magazine`) |
+| --- | --- |
+| Slides | `<Style>/PowerPoint/Ariviti_<Style>_Presentation.potx` |
+| Brochure, one-pager, datasheet, flyer | `<Style>/PowerPoint/Ariviti_<Style>_Print_Letter.potx` |
+| Word | `<Style>/Word/Ariviti_<Style>_<Type>.dotx`. If no type fits, use `Document_Starter`. |
+| Web page | `WEB/pages/Ariviti_<Style>_Page.html` |
+| Social image, email signature | `SOCIAL/` |
+
+1. **Open.** `python-pptx` and `python-docx` reject `.potx` and `.dotx`. In `[Content_Types].xml`, change `presentationml.template.main` to `presentationml.presentation.main`, or `wordprocessingml.template.main` to `wordprocessingml.document.main`. Change it back to save a template.
+2. **Build.** Slides: pick layouts by name and fill their placeholders. Word: use the named styles (Kicker, Title, Lead, Heading 1–4, Callout, Stat Number, Table Text, Source Note). HTML: keep the CSS variables and delete unused sections.
+3. **Keep.** Theme, master, logo, margins, page size, and text sizes stay as they are. Use theme colors, not typed hex values. If text does not fit, shorten it or split the page. Slide tables use style ID `{8F3A6C1E-2B4D-4E7A-9C15-A71B0D5E6F42}`.
+4. **New layout.** Duplicate the nearest layout and rearrange its existing elements. Do not add colors, fonts, or motifs.
+5. **Clean up.** Delete empty placeholders and prompt text. Set italic text upright. Use at most one full orange page per file.
+6. **Check.** Export to PDF and look at every page. Direct image export can drop table styles. Fix overflow, overlaps, and font substitution. Then run section 12.
+7. **Name.** `Ariviti_<Style>_<Type>.<ext>`.
 
 ### Email signature {#standard-email-signature-html}
 
@@ -410,9 +444,9 @@ If a task needs a color, font, or component that is not in this file, say so and
 
 ## 12. Checklist Before Output {#6-execution-prompting-instructions-for-ai-tools}
 
-1. Every color is one of the 14 values in section 4. No `#000000`.
+1. Every color is one of the 14 values in section 4 or, in template-based files, a theme color in section 10. No `#000000`.
 2. Fonts follow section 5. No Chillax text. No italics.
-3. Text contrast meets section 6. No orange text under 24px. No orange on indigo.
+3. Text contrast meets section 6. No orange text under 24px, except template kickers. No orange on Royal Indigo.
 4. No inline `style="..."` outside email HTML.
 5. Copy follows section 3: active voice, no audited terms, no exclamation marks, every metric sourced.
 6. Images and alt text follow section 8.

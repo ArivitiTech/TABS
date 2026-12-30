@@ -35,10 +35,14 @@ Every TABS asset file, listed by tier. See `living-style-guide.html` for the vis
 | File |
 |---|
 | Logo derivatives: Atmos, DCC, HR, IT, OCS, Open, Pulse, Scoop, Tabs; compressed core variants |
-| `Ariviti_Brand_Template.potx`, `Ariviti_Proposal.potx`, `Ariviti_Presentation.potx`, `Ariviti_Report_POV.potx`, `Ariviti_Internal.potx`, `Ariviti_OnePager.potx`, `Ariviti_Brochure.potx` |
-| `Corporate_16x9_Master.potx`, `Corporate_16x10_Master.potx`, `Printable_4x3_Master.potx` |
-| `Chart_Style_Gallery.pptx` (native, editable charts) |
-| Web component library: React ×6, Vue ×6, `tokens.css`, `components.css`, demo page |
+| `00_Start_Here.md`, `Ariviti_Clean_Layout_Catalog.pdf`, `Ariviti_Magazine_Layout_Catalog.pdf` |
+| Clean and Magazine PowerPoint: `Ariviti_<Style>_Presentation.potx`, `Ariviti_<Style>_Print_Letter.potx` |
+| Clean and Magazine Word: `Ariviti_<Style>_<Type>.dotx` for Document_Starter, Report_POV, Proposal, SOW_Project_Charter, Case_Study, Status_Report, Meeting_Minutes, Memo_Letter |
+| Social: LinkedIn post, LinkedIn banner, Open Graph image (Clean and Magazine `.html` with `.png` previews); `Email_Signature_Template.html` |
+| Deprecated: `Ariviti_Brand_Template.potx`, `Ariviti_Proposal.potx`, `Ariviti_Presentation.potx`, `Ariviti_Report_POV.potx`, `Ariviti_Internal.potx`, `Ariviti_OnePager.potx`, `Ariviti_Brochure.potx` |
+| Deprecated: `Corporate_16x9_Master.potx`, `Corporate_16x10_Master.potx`, `Printable_4x3_Master.potx` |
+| Deprecated: `Chart_Style_Gallery.pptx` (native, editable charts) |
+| Web component library: React ×6, Vue ×6, `tokens.css`, `components.css`, demo page; Clean and Magazine page starters |
 
 ## 04 · Compound (finished references) {#04-organism-full-assemblies}
 

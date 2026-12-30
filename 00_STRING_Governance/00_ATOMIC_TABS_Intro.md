@@ -82,7 +82,13 @@ Strings are non-visual. They cover positioning, voice, method, and decision righ
   * `00 Core Logo Variants/` — compressed core logos for web and email
   * Usage context: `02_ATOMS_Logos_Imagery.md` → Symbol-Only Usage
 
-* **`03_MOLECULE_Templates/POTX, PPTX/`**
+* **`03_MOLECULE_Templates/`**
+  * `00_Start_Here.md` — how to choose and use a template
+  * `Ariviti_Clean_Layout_Catalog.pdf` / `Ariviti_Magazine_Layout_Catalog.pdf` — every PowerPoint layout, with its name
+  * `Clean/` and `Magazine/` — `PowerPoint/` (presentation and US Letter print) and `Word/` (eight document types)
+  * `SOCIAL/` — LinkedIn post, LinkedIn banner, Open Graph image, email signature
+
+* **`03_MOLECULE_Templates/POTX, PPTX [DEPRECATED]/`** (reference only; use `Clean/` or `Magazine/` for new work)
   * `Ariviti_Brand_Template.potx`, `Ariviti_Presentation.potx`, `Ariviti_Proposal.potx`, `Ariviti_Report_POV.potx`, `Ariviti_Internal.potx`, `Ariviti_OnePager.potx`, `Ariviti_Brochure.potx`
   * `Corporate_16x9_Master.potx`, `Corporate_16x10_Master.potx`, `Printable_4x3_Master.potx` — slide masters by aspect ratio
   * `Chart_Style_Gallery.pptx` — native, editable chart styles
@@ -90,6 +96,7 @@ Strings are non-visual. They cover positioning, voice, method, and decision righ
 * **`03_MOLECULE_Templates/WEB/`**
   * `react/` and `vue/` — Alert, Badge, Button, Card, Nav, TextField
   * `tokens/tokens.css` / `tokens/components.css` — component tokens and styles
+  * `pages/` — Clean and Magazine web page starters
   * `demo/index.html` — all components on one page
 
 **Rule:** do not build anything in these folders from memory. Each molecule traces to `03_MOLECULE_Logos_Templates.md`, which traces to Strings, Particles, and Atoms. See `03_MOLECULE_Logos_Templates.md` → Build Principles.

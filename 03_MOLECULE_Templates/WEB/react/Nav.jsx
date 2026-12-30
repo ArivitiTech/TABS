@@ -14,7 +14,7 @@ export default function Nav({ links = [], actions, brandHref = "/", className = 
   return (
     <nav className={`ar-nav ${className}`.trim()} aria-label="Primary">
       <a className="ar-nav__brand" href={brandHref}>
-        <span className="ar-nav__brand-accent">a</span>riviti
+        <img src="https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_dark.svg" width="130" alt="Ariviti home" />
       </a>
       <ul className="ar-nav__links">
         {links.map((link) => (
