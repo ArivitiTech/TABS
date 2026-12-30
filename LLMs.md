@@ -221,6 +221,17 @@ Use only these 14 values. Do not add, approximate, or invent a color. Never use 
 - Numbers inside sentences stay in Plus Jakarta Sans. No monospace font.
 - Font stacks: `'Space Grotesk', sans-serif` and `'Plus Jakarta Sans', sans-serif`. Do not substitute a lookalike font. Do not import Google Fonts inside component snippets; use the project's font variables.
 
+### Font sources {#font-sources}
+
+- Full web pages: add this to the `<head>`. Do not load the CDN font files with `@font-face`; browsers block them on other sites.
+
+```html
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap">
+```
+
+- Word and PowerPoint: download and install Space Grotesk ([Regular](https://cdn.ariviti.com/tabs/01_PARTICLE_Typefaces/Space_Grotesk/static/SpaceGrotesk-Regular.ttf), [Bold](https://cdn.ariviti.com/tabs/01_PARTICLE_Typefaces/Space_Grotesk/static/SpaceGrotesk-Bold.ttf)) and Plus Jakarta Sans ([Regular](https://cdn.ariviti.com/tabs/01_PARTICLE_Typefaces/Plus_Jakarta_Sans/static/PlusJakartaSans-Regular.ttf), [Bold](https://cdn.ariviti.com/tabs/01_PARTICLE_Typefaces/Plus_Jakarta_Sans/static/PlusJakartaSans-Bold.ttf)). Office uses only installed fonts.
+- Chillax: do not load or install it. The logo files already contain the wordmark as shapes.
+
 ---
 
 ## 6. Accessibility {#4-accessibility-contrast-standards}
@@ -259,6 +270,18 @@ Self-check before release (1 point each): body/UI text at 4.5:1; no orange on Ro
 - Never distort, outline, add shadows, bevels, or glows, change letter spacing, apply gradients or other colors, or place the logo on a low-contrast background.
 - Favicon or app icon: symbol only, white or Indigo tile, 3X internal padding. Social avatar: symbol only, full color, centered. Watermark: symbol only, Soft Black at 8% opacity, bottom-right. Co-branding: primary lockup on the left, 2X vertical rule before the partner mark.
 - Logo files: `02_ATOM_Logo_Core/` (SVG, PNG, EPS). Division lockups: `03_MOLECULE_Logo_Derivatives/`.
+
+Fetch the logo from these public links. In file names, `dark` means dark lettering for light backgrounds.
+
+| Background | With tagline (default) | Without tagline | Symbol only |
+| --- | --- | --- | --- |
+| White or light | [logo_full_tag_dark.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_dark.svg) | [logo_full_dark.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_dark.svg) | [logo_symbol_dark.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_symbol_dark.svg) |
+| Indigo or Soft Black | [logo_full_tag_light.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_light.svg) | [logo_full_light.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_light.svg) | [logo_symbol_light.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_symbol_light.svg) |
+| Photo or colored | [logo_full_tag_white.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_tag_white.svg) | [logo_full_white.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_full_white.svg) | [logo_symbol_white.svg](https://cdn.ariviti.com/tabs/02_ATOM_Logo_Core/SVG/logo_symbol_white.svg) |
+
+- Web: link the SVG in an `<img>` with `alt="Ariviti"`. Set the height only, so the proportions hold.
+- Email, Word, and PowerPoint: use the PNG. In the link, change `/SVG/` to `/PNG/` and `.svg` to `.png`. The Office templates already contain the logo.
+- If the link is blocked, ask the user to attach the file. Never redraw the logo or type it as text.
 
 ---
 
